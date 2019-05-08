@@ -54,10 +54,9 @@ The following table represents the JSON schema of the input data that the Anova 
 
 The following table represents an example scenario of Anova test, where `stress` (stress level) is a dependent variable and `time` (time on which stress level is measured) is an independent variable. The independent variable `time` has three levels, i.e. `normal`, `announces layoffs` and `during layoffs`.
 
-<div align="center"> 
+
 
 **Table 3:** Example of Anova API Input
-</div>
 
 ```json 
 {
@@ -77,10 +76,9 @@ The following table represents an example scenario of Anova test, where `stress`
 
 The following table represents the JSON schema of the outputs which will be returned by Anova service. The Anova service will return two values, i.e. `fstatistics` and `pvalue`. 
 
-<div align="center"> 
+ 
 
 **Table 4:** JSON Schema of Example of Anova API Output
-</div>
 
 ```json 
 {
@@ -101,11 +99,9 @@ The following table represents the JSON schema of the outputs which will be retu
  ```
 
 The following table represents an example output returned by the Anova service.
-
-<div align="center"> 
+ 
 
 **Table 5:** Example of Anova API Output
-</div>
 
 ```json 
 {
@@ -122,11 +118,9 @@ The T Test service are responsible for performing different types of T Test and 
 ### 2.1 One Sample T Test `(/ttestonesample)`
 
 This API service performs a one sample T Test on the sample data provided as input. There are two properties which need to be provided as input to this service, i.e. `compareToMean` and `sample1` (Sample Data). The following table describes the JSON schema of the input which can be processed by the One Sample T Test service.
-
-<div align="center"> 
+ 
 
 **Table 6:**  JSON Schema of One Sample T Test API Input
-</div>
 
 ```json 
 {
@@ -154,10 +148,8 @@ This API service performs a one sample T Test on the sample data provided as inp
 
 The following table represents an example input data on which T Test will be performed, where we have sample data `(sample1)` and `compareToMean` value.
 
-<div align="center"> 
 
 **Table 7:**  Example of One Sample T Test API Input
-</div>
 
 ```json 
 {
@@ -170,10 +162,8 @@ The following table represents an example input data on which T Test will be per
 
 The following table represents the JSON schema of the output to be returned by the One Sample T Test service. It returns two values calculated by this service, i.e. `tStatistic` and `pvalue`.
 
-<div align="center"> 
 
 **Table 8:**  JSON Schema of One Sample T Test API Output
-</div>
 
 ```json 
 {
@@ -195,10 +185,8 @@ The following table represents the JSON schema of the output to be returned by t
 
 The following table represents an example output returned by the One Sample T Test service.
 
-<div align="center"> 
 
 **Table 9:**  Example of One Sample T Test API Output
-</div>
 
 ```json 
 {
@@ -211,10 +199,8 @@ The following table represents an example output returned by the One Sample T Te
 
 This API call is performed to test a T Test Hypothesis based on the provided `alpha` value and sample data `(sample1)`. The following table represents the JSON schema of the input data to be provided to the One Sample T Test Hypothesis Testing service. The input data is same as the One Sample T Test service, except the `alpha` value.
 
-<div align="center">
 
 **Table 10:**  JSON Schema of One Sample T Test Hypothesis Testing API Input
-</div>
 
 ```json 
 {
@@ -251,10 +237,8 @@ This API call is performed to test a T Test Hypothesis based on the provided `al
 
 The following table describes an example input data to the One Sample T Test Hypothesis Testing service.
 
-<div align="center">
 
 **Table 11:**  Example of One Sample T Test Hypothesis Testing API Input
-</div>
 
 ```json 
 {
@@ -269,11 +253,9 @@ The following table describes an example input data to the One Sample T Test Hyp
  ```
 
 The following table represents the JSON schema of the output which will be returned by the One Sample T Test Hypothesis Testing service. I will return only one property, i.e. `rejectNullHypothesis` which will either be `true` or `false`. True means null hypothesis rejected and false otherwise.
-
-<div align="center"> 
+ 
 
 **Table 12:**  JSON Schema of One Sample T Test Hypothesis Testing API Output
-</div>
 
 ```json 
 {
@@ -289,10 +271,8 @@ The following table represents the JSON schema of the output which will be retur
 
 The following table represents an example output returned by the One Sample T Test Hypothesis Testing service. Here the value returned for `rejectNullHypothesis` is `false`, which means the null hypothesis is not rejected.
 
-<div align="center"> 
 
 **Table 13:**  Example of One Sample T Test Hypothesis Testing API Output
-</div>
 
 ```json 
 {
@@ -304,10 +284,8 @@ The following table represents an example output returned by the One Sample T Te
 
 The Two Sample T Test API service is responsible for performing a Two Sample T Test. You can specify the T Test Type in the `tTestType` property, either as `paired` or `unpaired`. This service takes two samples as input data in the `sample1` and `sample2` properties. The following table represents the JSON schema of the input data which can be processed by this service.
 
-<div align="center"> 
 
 **Table 14:**  JSON Schema of Two Sample T Test API Input
-</div>
 
 ```json 
 {
@@ -347,10 +325,8 @@ The Two Sample T Test API service is responsible for performing a Two Sample T T
 
 The following table represents an example input data which can be processed by the Two Sample T Test service. It will perform a Paired Two Sample T Test, as specified in `tTestType`, on the sample data provided in `sample1` and `sample2`.
 
-<div align="center"> 
 
 **Table 15:**  Example of Two Sample T Test API Input
-</div>
 
 ```json 
 {
@@ -366,10 +342,8 @@ The following table represents an example input data which can be processed by t
 
 The Two Sample T Test API will return two values, i.e. `t-statistics` and `p-value` calculated by the Two Sample T Test. The following table represents the JSON schema of the output which will be returned by the Two Sample T Test service.
 
-<div align="center"> 
 
 **Table 16:**  JSON Schema of Two Sample T Test API Output
-</div>
 
 ```json 
 {
@@ -391,10 +365,8 @@ The Two Sample T Test API will return two values, i.e. `t-statistics` and `p-val
 
 The following table represents an example output returned by the Two Sample T Test service.
 
-<div align="center">
 
 **Table 17:**  Example of Two Sample T Test API Output
-</div>
 
 ```json 
 {
@@ -407,10 +379,8 @@ The following table represents an example output returned by the Two Sample T Te
 
 The Two Sample T Test Hypothesis Testing API is performed to test a Two Sample T Test Hypothesis based on `alpha` value provided. The input data is same as Two Sample T Test, except the `alpha` value. The following table represents the JSON schema of the input which be processed by this service.
 
-<div align="center">
 
 **Table 18:**  JSON Schema of Two Sample T Test Hypothesis Testing API Input
-</div>
 
 ```json 
 {
@@ -454,10 +424,8 @@ The Two Sample T Test Hypothesis Testing API is performed to test a Two Sample T
 
 The following table represents an example input to the Two Sample T Test Hypothesis Testing service.
 
-<div align="center">
 
 **Table 19:**  Example of Two Sample T Test Hypothesis Testing API Input
-</div>
 
 ```json 
 {
@@ -474,10 +442,8 @@ The following table represents an example input to the Two Sample T Test Hypothe
 
 The Two Sample T Test Hypothesis Testing API service returns a single property, i.e. `rejectNullHypothesis` which can either be `true` or `false`. True means null hypothesis rejected and false otherwise. The following represents the JSON schema of the output returned by this service. 
 
-<div align="center"> 
 
 **Table 20:**  JSON Schema of Two Sample T Test Hypothesis Testing API Output
-</div>
 
 ```json 
 {
@@ -493,10 +459,8 @@ The Two Sample T Test Hypothesis Testing API service returns a single property, 
 
 The following table represents an example output returned by the Two Sample T Test Hypothesis Testing service. Here the value returned for `rejectNullHypothesis` is `true`, which means the null hypothesis is rejected.
 
-<div align="center">
 
 **Table 21:**  Example of Two Sample T Test Hypothesis Testing API Output
-</div>
 
 ```json 
 {
