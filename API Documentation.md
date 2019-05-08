@@ -19,20 +19,6 @@ The following table summarizes the web information needed to access the supporte
 | Headers     | Content-Type: application/json     |
 | Sub-services     | /anova 	<br /> /ttestonesample <br /> /ttestonesamplehypothesis <br /> /ttesttwosample <br /> /ttesttwosamplehypothesis     |
 
-
-
-<div align="center"> 
-
-**Table 1:** Hypothesis Testing API Description <br />
-
-| Attribute | Value |
-| -------- | -------- |
-| Method     | POST     |
-| Base URL     | /hypothesisTesting     |
-| Headers      | Content-Type: application/json     |
-| Sub-services |  /anova 	<br /> /ttestonesample <br /> /ttestonesamplehypothesis <br /> /ttesttwosample <br /> /ttesttwosamplehypothesis|
-</div>
-
 Each supported sub-service is described in detail below;
 
 ## 1. Anova `(/anova)`
