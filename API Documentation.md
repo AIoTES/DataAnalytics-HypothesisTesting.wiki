@@ -13,7 +13,8 @@ The following table summarizes the web information needed to access the supporte
 
 | Attribute | Value |
 | -------- | -------- |
-| Text     | Text     |
+| Method     | POST     |
+| Base URL     | /hypothesisTesting     |
 
 
 
