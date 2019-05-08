@@ -11,7 +11,7 @@ The following table summarizes the web information needed to access the supporte
 
 <div align="center"> 
 
-** Table 1: ** Hypothesis Testing API Description <br />
+**Table 1:** Hypothesis Testing API Description <br />
 
 | Attribute | Value |
 | -------- | -------- |
