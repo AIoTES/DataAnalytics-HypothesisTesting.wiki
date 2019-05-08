@@ -15,6 +15,8 @@ The following table summarizes the web information needed to access the supporte
 | -------- | -------- |
 | Method     | POST     |
 | Base URL     | /hypothesisTesting     |
+| Headers     | Content-Type: application/json     |
+| Sub-services     | /anova 	<br /> /ttestonesample <br /> /ttestonesamplehypothesis <br /> /ttesttwosample <br /> /ttesttwosamplehypothesis     |
 
 
 
