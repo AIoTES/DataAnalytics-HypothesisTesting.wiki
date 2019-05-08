@@ -27,10 +27,8 @@ The Anova service is responsible for performing a One-way Anova Test. This test 
 
 The following table represents the JSON schema of the input data that the Anova service needs to perform the test. It takes the dependent and independent variable names in the `options` property and samples data in the `dataDesc` property.
 
-<div align="center"> 
 
 **Table 2:** JSON Schema of Anova API Input
-</div>
 
 ```json 
 {
