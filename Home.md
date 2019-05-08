@@ -4,4 +4,4 @@
 
 ### 2. [Development & Deployment](Activage hypothesis testing)
 
-### 3. [Deploy Docker Image from Gitlab Registry](Deploy docker from gitlab registry)
+### 3. [Deploy Docker Image from Activage Docker Registry](https://git.activageproject.eu/Data_Analytics/Hypothesis_Testing/wiki/Deploy+Docker+from+Activage+Docker+Registry)
