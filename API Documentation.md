@@ -10,7 +10,7 @@ There are two hypothesis testing service availble;
 The following table summarizes the web information needed to access the supported services of the Hypothesis Testing API:
 
 
-
+**Table 1:** Hypothesis Testing API Description
 | Attribute | Value |
 | -------- | -------- |
 | Method     | POST     |
