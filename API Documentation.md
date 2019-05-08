@@ -11,6 +11,7 @@ The following table summarizes the web information needed to access the supporte
 
 
 **Table 1:** Hypothesis Testing API Description
+
 | Attribute | Value |
 | -------- | -------- |
 | Method     | POST     |
